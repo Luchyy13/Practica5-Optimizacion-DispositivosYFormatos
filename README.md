@@ -40,8 +40,6 @@ Esto es util para disiminuir el número de objetos y disminuir las draw calls.
 En esta práctica no he modificado ni creado nuevos LODs, ya que el escenario es un espacio interior relativamente pequeño.
 
 ## Comparación visual
-A continuación, se muestran capturas del escenario antes y después de aplicar las optimizaciones. Ambas están tomadas desde el mismo punto de vista para poder comparar los cambios.
-
 
 ## Antes de la optimización
 ![Comparativa](./Imagenes/SinOptimizacion.png)
